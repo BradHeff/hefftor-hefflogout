@@ -1,3 +1,2 @@
 #!/usr/bin/env sh
-
-/usr/lib/hefflogout/hefflogout
+exec python3 /usr/lib/hefflogout/hefflogout.py "$@"
